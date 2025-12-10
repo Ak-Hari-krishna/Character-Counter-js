@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Count</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 10px;
+            box-sizing: border-box;
+            background-color: rgb(159, 19, 140);
+        }
+        #message{
+            padding: 5px;
+            width: 450px;
+            height: 200px;
+            color: #fff;
+        }
+        ::placeholder{
+            color: #fff;
+        }
+        textarea{
+            border:5px solid black;
+            border-radius: 5px;
+            
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+        <h1>Live Character Counter</h1>
+        <textarea id="message" placeholder="Type Text Here"></textarea>
+        <div class="counter">Characters: <span id="count">0</span></div>
+    </center>
+    <script>
+        let msg = document.getElementById('message');
+        let count = document.getElementById('count');
+
+        msg.addEventListener('input', ()=> {
+            count.innerText = msg.value.length;
+        })
+    </script>
+</body>
+</html>
